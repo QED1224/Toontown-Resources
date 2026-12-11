@@ -1,3 +1,7 @@
+> **Heads up**: This is the original guide to Toontown Online, last revised in 2020.
+> Its successor, updated for Toontown Rewritten, is
+> [The Toontown Rewritten Strategy Guide](https://qed1224.github.io/Toontown-Resources/).
+
 # Contents <a name="contents"></a>
 - [Introduction](#intro)
 - [Core Knowledge](#core-knowledge)
